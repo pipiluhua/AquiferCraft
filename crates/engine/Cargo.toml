@@ -1,0 +1,18 @@
+[package]
+name = "aquifer-engine"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Stateful application controller, command dispatcher, undo/redo, and built-in hydrogeology sample suites"
+
+[lints]
+workspace = true
+
+[dependencies]
+aquifer-core = { workspace = true }
+aquifer-io = { workspace = true }
+aquifer-math = { workspace = true }
+aquifer-report = { workspace = true }
+aquifer-units = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }

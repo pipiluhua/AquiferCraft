@@ -1,0 +1,14 @@
+[package]
+name = "aquifer-math"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Pure Rust analytical, Laplace-Stehfest, diagnostic derivative, slug, packer, and nonlinear fitting kernels"
+
+[lints]
+workspace = true
+
+[dependencies]
+num-complex = { workspace = true }
+serde = { workspace = true }
+thiserror = { workspace = true }

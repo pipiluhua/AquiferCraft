@@ -1,0 +1,19 @@
+[package]
+name = "aquifer-craft-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Headless CLI for AquiferCraft hydrogeological analysis, benchmarks, and reports"
+
+[lints]
+workspace = true
+
+[dependencies]
+aquifer-core = { workspace = true }
+aquifer-engine = { workspace = true }
+aquifer-io = { workspace = true }
+aquifer-math = { workspace = true }
+aquifer-report = { workspace = true }
+aquifer-units = { workspace = true }
+clap = { workspace = true }
+serde_json = { workspace = true }

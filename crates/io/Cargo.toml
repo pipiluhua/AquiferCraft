@@ -1,0 +1,20 @@
+[package]
+name = "aquifer-io"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Pure Rust project persistence, CSV/logger ASCII, XLSX spreadsheet, and DXF site plan I/O"
+
+[lints]
+workspace = true
+
+[dependencies]
+aquifer-core = { workspace = true }
+aquifer-math = { workspace = true }
+aquifer-units = { workspace = true }
+chrono = { workspace = true }
+roxmltree = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+zip = { workspace = true }

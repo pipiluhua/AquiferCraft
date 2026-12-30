@@ -1,0 +1,17 @@
+[package]
+name = "aquifer-report"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Pure Rust PDF 1.4, SVG, HTML, and Markdown aquifer test report generator"
+
+[lints]
+workspace = true
+
+[dependencies]
+aquifer-core = { workspace = true }
+aquifer-math = { workspace = true }
+aquifer-units = { workspace = true }
+flate2 = { workspace = true }
+image = { workspace = true }
+serde = { workspace = true }

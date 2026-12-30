@@ -1,0 +1,27 @@
+[package]
+name = "aquifer-ui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Cross-platform egui scientific hydrogeology workstation UI"
+
+[lints]
+workspace = true
+
+[dependencies]
+aquifer-core = { workspace = true }
+aquifer-engine = { workspace = true }
+aquifer-io = { workspace = true }
+aquifer-math = { workspace = true }
+aquifer-units = { workspace = true }
+egui = { workspace = true }
+image = { workspace = true }
+sys-locale = { workspace = true }
+web-time = { workspace = true }
+
+[features]
+default = []
+rfd-dialogs = ["dep:rfd"]
+
+[target.'cfg(not(target_arch = "wasm32"))'.dependencies]
+rfd = { workspace = true, optional = true }

@@ -1,0 +1,8 @@
+/target/
+/out/
+/_craft-study/
+/_craft-anything/
+*.log
+.DS_Store
+Thumbs.db
+/dist/

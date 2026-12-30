@@ -1,0 +1,5 @@
+# name,role,x_m,y_m,elev_m,swl_m,rc_m,rw_m,screen_top_m,screen_bot_m
+PW-Field,Pumping,0.0,0.0,108.5,6.0,0.150,0.200,12.0,34.0
+MW-N,Observation,25.0,0.0,108.8,6.2,0.050,0.080,12.0,34.0
+MW-E,Observation,0.0,45.0,108.2,5.8,0.050,0.080,12.0,34.0
+BH-Pack,PackerBorehole,120.0,30.0,112.0,8.0,0.045,0.050,30.0,35.0

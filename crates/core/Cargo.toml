@@ -1,0 +1,16 @@
+[package]
+name = "aquifer-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Project domain model, barometric/trend preprocessing, and spatial contour/streamline kernels"
+
+[lints]
+workspace = true
+
+[dependencies]
+aquifer-units = { workspace = true }
+aquifer-math = { workspace = true }
+chrono = { workspace = true }
+serde = { workspace = true }
+thiserror = { workspace = true }

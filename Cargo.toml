@@ -1,0 +1,68 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/aquifer-units",
+    "crates/math",
+    "crates/core",
+    "crates/io",
+    "crates/report",
+    "crates/engine",
+    "crates/ui",
+    "apps/aquifer-craft-cli",
+    "apps/aquifer-craft",
+]
+
+[workspace.package]
+version = "0.2.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+rust-version = "1.90"
+authors = ["AquiferCraft Contributors"]
+
+[workspace.dependencies]
+aquifer-units = { path = "crates/aquifer-units" }
+aquifer-math = { path = "crates/math" }
+aquifer-core = { path = "crates/core" }
+aquifer-io = { path = "crates/io" }
+aquifer-report = { path = "crates/report" }
+aquifer-engine = { path = "crates/engine" }
+aquifer-ui = { path = "crates/ui" }
+
+thiserror = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+chrono = { version = "0.4", features = ["serde"] }
+clap = { version = "4", default-features = false, features = ["std", "derive", "help", "usage", "error-context"] }
+num-complex = "0.4"
+zip = { version = "4", default-features = false, features = ["deflate"] }
+roxmltree = "0.20"
+flate2 = "1"
+web-time = "1"
+sys-locale = "0.3"
+image = { version = "0.25", default-features = false, features = ["png"] }
+
+# UI
+egui = "0.37"
+eframe = { version = "0.37", default-features = false, features = ["default_fonts", "system_fonts", "glow"] }
+rfd = { version = "0.16", default-features = false }
+arboard = "3"
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+dbg_macro = "warn"
+todo = "warn"
+too_many_arguments = "allow"
+type_complexity = "allow"
+
+[profile.dev.package."*"]
+opt-level = 2
+
+[profile.dev]
+opt-level = 1
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
